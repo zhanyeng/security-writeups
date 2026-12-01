@@ -16,4 +16,4 @@ More writeups coming as I work through the rest of the SQL injection and XSS mod
 - Practising on TryHackMe, including labs from the Jr Penetration Tester path.
 - Currently studying for the Certified Ethical Hacker (CEH) exam.
 
-[LinkedIn](#) · [Email](#)
+ [lauzhanyeng2001@gmail.com](#)
