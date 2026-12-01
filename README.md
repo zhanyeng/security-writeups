@@ -7,7 +7,7 @@ A collection of writeups from hands-on labs and challenges I've worked through, 
 | Title | Topic | Source |
 |---|---|---|
 | [Extracting Data via Verbose SQL Errors](./portswigger-visible-error-sqli.md) | SQL Injection — error-based, CAST() data leak | PortSwigger Web Security Academy |
-| [Bypassing a WAF with XML Entity Encoding](./portswigger-waf-bypass-xeml-encoding.md) | SQL Injection — WAF Bypass | PortSwigger Web Security Academy |
+| [Bypassing a WAF with XML Entity Encoding](./portswigger-waf-bypass-xml-encoding.md) | SQL Injection — WAF Bypass | PortSwigger Web Security Academy |
 
 More writeups coming as I work through the rest of the SQL injection and XSS modules.
 
